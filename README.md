@@ -70,6 +70,15 @@ It includes:
 - Consolidated business insights.
 - Conclusion and limitations.
 
+## 📁 Repository Structure
+
+Cognifyz-Investment-Analysis/
+│
+├── Dashboard/
+├── Documentation/
+├── Screenshots/
+└── README.md
+
 ## 🎓 Learning Outcomes
 
 Through this project, I gained practical experience in:
