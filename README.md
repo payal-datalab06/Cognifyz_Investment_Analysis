@@ -72,12 +72,14 @@ It includes:
 
 ## 📁 Repository Structure
 
+```text
 Cognifyz-Investment-Analysis/
 │
 ├── Dashboard/
 ├── Documentation/
 ├── Screenshots/
 └── README.md
+```
 
 ## 🎓 Learning Outcomes
 
